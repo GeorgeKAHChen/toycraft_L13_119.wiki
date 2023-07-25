@@ -18,7 +18,7 @@ forge     | 44.1.23     | forge
 ## 1组：核心 mod/2组；主要 mod
 文件名     | 翻译    | 介绍 
 --- | --- | ---
-101-toycraft | 玩具国计划 | 玩具国计划 1.19 mod
+[100-toycraft](https://github.com/GeorgeKAHChen/toycraft_L13_119/releases/download/v1.0/toycraft-1.19.3-1.0.0.jar) | 玩具国计划 | 玩具国计划 1.19 mod
 201-Paraglider | 滑翔伞 | 十周目塞尔达山寨中的滑翔伞
 
 
