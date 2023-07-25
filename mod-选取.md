@@ -44,7 +44,7 @@ forge     | 44.1.23     | forge
 文件名     | 介绍
 --- | --- 
 401-worldedit-mod | 世界编辑器
-402-CraftTweaker-forge | 用于修改合成表等
+[402-CraftTweaker-forge](https://mediafilez.forgecdn.net/files/4650/355/CraftTweaker-forge-1.19.3-11.0.2.jar) | 用于修改合成表等
 403-incontrol | 用于修改掉落等
 404-CustomSkinLoader_ForgeActive | 皮肤插件
 405-ftb-quests-forge | 
