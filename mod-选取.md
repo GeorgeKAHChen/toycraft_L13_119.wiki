@@ -43,11 +43,11 @@ forge     | 44.1.23     | forge
 
 文件名     | 介绍
 --- | --- 
-401-worldedit-mod | 世界编辑器
+[401-worldedit-mod]() | 世界编辑器
 [402-CraftTweaker-forge](https://mediafilez.forgecdn.net/files/4650/355/CraftTweaker-forge-1.19.3-11.0.2.jar) | 用于修改合成表等
 [403-incontrol](https://mediafilez.forgecdn.net/files/4619/383/incontrol-1.19.3-8.0.7.jar) | 用于修改掉落等
-[404-CustomSkinLoader]() | 皮肤插件
-405-ftb-quests-forge | 任务插件
+[404-CustomSkinLoader](https://mediafilez.forgecdn.net/files/4365/984/CustomSkinLoader_ForgeActive-14.15.2.jar) | 皮肤插件
+[405-ftb-quests-forge](https://mediafilez.forgecdn.net/files/4653/0/ftb-quests-forge-1902.5.1-build.250.jar) | 任务插件
 
 
 
@@ -57,3 +57,7 @@ forge     | 44.1.23     | forge
 前置 |
 --- |
 [501-balm-forge](https://mediafilez.forgecdn.net/files/4442/623/balm-forge-1.19.3-5.0.4.jar)
+[502-architectury](https://mediafilez.forgecdn.net/files/4555/756/architectury-7.1.86-forge.jar)
+[503-item-filters](https://mediafilez.forgecdn.net/files/4553/326/item-filters-forge-1902.2.9-build.51.jar)
+[504-ftb-library-forge](https://mediafilez.forgecdn.net/files/4661/834/ftb-library-forge-1902.4.1-build.236.jar)
+[505-ftb-quests-forge](https://mediafilez.forgecdn.net/files/4653/0/ftb-quests-forge-1902.5.1-build.250.jar)
