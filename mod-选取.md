@@ -61,3 +61,4 @@ forge     | 44.1.23     | forge
 [503-item-filters](https://mediafilez.forgecdn.net/files/4553/326/item-filters-forge-1902.2.9-build.51.jar)
 [504-ftb-library-forge](https://mediafilez.forgecdn.net/files/4661/834/ftb-library-forge-1902.4.1-build.236.jar)
 [505-ftb-quests-forge](https://mediafilez.forgecdn.net/files/4653/0/ftb-quests-forge-1902.5.1-build.250.jar)
+[506-ftb-teams-forge](https://mediafilez.forgecdn.net/files/4611/938/ftb-teams-forge-1902.2.14-build.123.jar)
